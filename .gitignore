@@ -9,8 +9,17 @@ venv.bak/
 virtualenv/
 .conda/
 conda-env/
-.claude/
 
+# Other folders
+.claude/
+probes/
+oof/
+runs/
+logs/
+submissions/
+synthetic/
+
+# Files
 *.mp4
 script.docx
 script.pdf
