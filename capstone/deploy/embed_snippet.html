@@ -1,0 +1,26 @@
+<!-- Paste into a GoDaddy Website Builder "HTML" / "Embed code" section
+     when the Flask API runs elsewhere (Render, Railway, a VPS...).
+     Replace API_URL, and add your site's origin to ALLOWED_ORIGINS in app.py. -->
+<div id="car-est" style="font-family:sans-serif;max-width:420px">
+  <input id="ce-name" placeholder="Car name e.g. Maruti Swift VDI" style="width:100%;margin:4px 0">
+  <input id="ce-year" type="number" placeholder="Year" style="width:100%;margin:4px 0">
+  <input id="ce-km" type="number" placeholder="Kilometers driven" style="width:100%;margin:4px 0">
+  <select id="ce-fuel" style="width:100%;margin:4px 0"><option>Petrol</option><option>Diesel</option><option>CNG</option><option>LPG</option><option>Electric</option></select>
+  <select id="ce-trans" style="width:100%;margin:4px 0"><option>Manual</option><option>Automatic</option></select>
+  <button id="ce-go">Estimate</button>
+  <p id="ce-out" style="font-weight:bold"></p>
+</div>
+<script>
+const API_URL = "https://your-api.onrender.com/api/predict";
+document.getElementById("ce-go").onclick = async () => {
+  const v = id => document.getElementById(id).value;
+  const out = document.getElementById("ce-out");
+  out.textContent = "…";
+  const r = await fetch(API_URL, {method:"POST", headers:{"Content-Type":"application/json"},
+    body: JSON.stringify({name:v("ce-name"), year:v("ce-year"), kilometers_driven:v("ce-km"),
+                          fuel_type:v("ce-fuel"), transmission:v("ce-trans"),
+                          location:"Mumbai", owner_type:"First", seats:5})});
+  const j = await r.json();
+  out.textContent = r.ok ? `≈ ₹${j.price_lakh} lakh` : j.error;
+};
+</script>

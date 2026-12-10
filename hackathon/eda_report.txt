@@ -1,0 +1,101 @@
+﻿[data] data: train (80000, 18), test (20000, 17), target='target', 7 classes
+
+================================================================================
+COLUMNS
+================================================================================
+                            dtype  n_unique  miss_train_%  miss_test_%
+battery_health_pct        float64      1242          0.00         0.00
+joint_torque_variance     float64       766          3.75         3.76
+vision_accuracy           float64       692          0.00         0.00
+task_completion_rate      float64       790          0.00         0.00
+error_count_7d              int64        38          0.00         0.00
+avg_cycle_time_sec        float64       301          0.00         0.00
+uptime_hrs                float64       121          0.00         0.00
+last_maintenance_days       int64       121          0.00         0.00
+sensor_calibration_score  float64       790          0.00         0.00
+motor_temperature_c       float64       701          0.00         0.00
+load_capacity_pct         float64       900          0.00         0.00
+software_version            int64         3          0.00         0.00
+shift_hours_last_7d         int64        85          0.00         0.00
+self_diagnostic_score     float64       951          0.00         0.00
+motion_elegance_score     float64       551          0.00         0.00
+shift_reliability_index   float64       895          0.00         0.00
+
+16 numeric, 0 categorical
+
+first rows:
+        row_id  battery_health_pct  joint_torque_variance  vision_accuracy  task_completion_rate  error_count_7d  avg_cycle_time_sec  uptime_hrs  last_maintenance_days  sensor_calibration_score  motor_temperature_c  load_capacity_pct  software_version  shift_hours_last_7d  self_diagnostic_score  motion_elegance_score  shift_reliability_index  target
+0  RBT_000001                81.2                  0.407            0.841                 0.640               6                12.0         7.2                      8                     0.780                 60.9              1.000                 2                   22                   65.0                   42.2                     50.3       4
+1  RBT_000002                83.5                  0.105            0.995                 0.985               0                 6.8         6.7                      6                     1.000                 43.0              0.927                 3                   29                  100.0                   77.4                     83.0       7
+2  RBT_000003                80.3                  0.126            0.811                 0.924               4                 8.3         6.8                     17                     0.942                 49.3              1.000                 3                   25                   92.2                   91.9                     74.6       6
+3  RBT_000004               100.0                  0.112            0.914                 0.910               2                 5.0         7.0                     29                     1.000                 55.6              1.000                 3                   24                   73.0                   52.7                     65.0       5
+4  RBT_000005                70.3                  0.204            0.951                 0.894              20                11.0         5.5                    105                     0.884                 69.0              0.601                 1                   48                   18.9                   83.4                     31.9       3
+
+================================================================================
+TARGET
+================================================================================
+        count    pct
+target              
+1        4764   5.96
+2        5735   7.17
+3        7816   9.77
+4       12431  15.54
+5       23744  29.68
+6       16041  20.05
+7        9469  11.84
+
+majority-class accuracy = 0.2968  (the floor any model must beat)
+
+================================================================================
+MISSINGNESS BY CLASS  (% missing; big differences = missingness is a signal)
+================================================================================
+target                   1    2    3    4    5    6    7
+joint_torque_variance  3.6  3.4  3.4  3.8  3.9  3.9  3.6
+
+rows by number of missing values per class:
+target     1     2     3      4      5      6     7
+row_0                                              
+0       4593  5540  7549  11953  22815  15423  9130
+1        171   195   267    478    929    618   339
+
+================================================================================
+DUPLICATES / OVERLAP
+================================================================================
+duplicate feature rows in train: 0
+duplicate feature rows in test: 0
+test rows identical to a train row: 0
+
+================================================================================
+NUMERIC FEATURES vs CLASS INDEX  (are the levels ordered?)
+================================================================================
+                 feature  spearman  monotonic  med_0  med_1  med_2  med_3  med_4  med_5  med_6
+ shift_reliability_index  0.955763       True 12.000 24.400 35.800 48.400 59.850 72.000 84.000
+          error_count_7d -0.757500      False  6.000 20.000 14.000  8.000  6.000  3.000  1.000
+       load_capacity_pct  0.661630      False  0.829  0.385  0.588  0.739  0.811  0.920  0.969
+sensor_calibration_score  0.659459      False  0.849  0.570  0.697  0.805  0.869  0.950  0.980
+    task_completion_rate  0.658100      False  0.786  0.582  0.736  0.866  0.909  0.960  0.980
+   self_diagnostic_score  0.622874      False 79.000 35.000 49.100 63.600 71.800 86.800 92.700
+         vision_accuracy  0.579766      False  0.871  0.647  0.756  0.851  0.898  0.939  0.970
+   joint_torque_variance -0.551543      False  0.138  0.386  0.307  0.176  0.141  0.101  0.070
+     motor_temperature_c -0.525800      False 45.800 71.300 63.200 55.900 52.100 45.100 39.000
+      avg_cycle_time_sec -0.512875      False 12.600 21.800 16.600 13.300 12.000 10.000  8.800
+      battery_health_pct  0.499801      False 75.900 37.500 50.600 67.500 76.100 84.800 90.400
+        software_version  0.455684      False  2.000  1.000  2.000  2.000  2.000  3.000  3.000
+   last_maintenance_days -0.400701      False  2.000 61.000 50.000 27.000 21.000 13.000  7.000
+              uptime_hrs  0.388423       True  1.800  5.400  5.700  6.300  6.800  7.000  7.000
+     shift_hours_last_7d -0.364824      False 23.000 48.000 41.000 35.000 31.000 27.000 25.000
+   motion_elegance_score  0.004306      False 67.950 67.400 67.700 67.700 67.600 67.700 67.800
+
+2/16 features have class medians that move in one direction.
+Many monotonic, strongly correlated features -> ordered levels; try --mode ordinal.
+Classes that break the pattern in the medians are the non-ordinal ones (watch them in the confusion matrix).
+
+================================================================================
+CATEGORICAL FEATURES
+================================================================================
+
+================================================================================
+ID LEAKAGE CHECK
+================================================================================
+spearman(row_id number, class) = 0.0024  (|rho| > 0.05 means the id carries signal; investigate)
+train id range RBT_000001..RBT_080000, test id range RBT_080001..RBT_100000

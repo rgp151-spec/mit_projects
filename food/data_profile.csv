@@ -1,0 +1,546 @@
+column,value,count
+restaurant_name,Shake Shack,219
+restaurant_name,The Meatball Shop,132
+restaurant_name,Blue Ribbon Sushi,119
+restaurant_name,Blue Ribbon Fried Chicken,96
+restaurant_name,Parm,68
+restaurant_name,RedFarm Broadway,59
+restaurant_name,RedFarm Hudson,55
+restaurant_name,TAO,49
+restaurant_name,Han Dynasty,46
+restaurant_name,Blue Ribbon Sushi Bar & Grill,44
+restaurant_name,Nobu Next Door,42
+restaurant_name,Sushi of Gari 46,37
+restaurant_name,Rubirosa,37
+restaurant_name,Momoya,30
+restaurant_name,Blue Ribbon Sushi Izakaya,29
+restaurant_name,Five Guys Burgers and Fries,29
+restaurant_name,Tamarind TriBeCa,27
+restaurant_name,Bareburger,27
+restaurant_name,Jack's Wife Freda,25
+restaurant_name,Sushi of Gari Tribeca,24
+restaurant_name,Chipotle Mexican Grill $1.99 Delivery,23
+restaurant_name,Cafe Mogador,18
+restaurant_name,Yama Japanese Restaurant,18
+restaurant_name,ilili Restaurant,18
+restaurant_name,The Smile,18
+restaurant_name,Cafe Habana,16
+restaurant_name,Sushi of Gari,16
+restaurant_name,The Kati Roll Company,16
+restaurant_name,Westville Hudson,15
+restaurant_name,P.J. Clarke's,15
+restaurant_name,J. G. Melon,15
+restaurant_name,Hill Country Fried Chicken,14
+restaurant_name,Osteria Morini,14
+restaurant_name,Empanada Mama (closed),13
+restaurant_name,Vanessa's Dumplings,13
+restaurant_name,Otto Enoteca Pizzeria,12
+restaurant_name,S'MAC,12
+restaurant_name,Burger Joint,12
+restaurant_name,Sushi Samba,11
+restaurant_name,Melt Shop,11
+restaurant_name,Balthazar Boulangerie,10
+restaurant_name,Cafeteria,9
+restaurant_name,Xi'an Famous Foods,9
+restaurant_name,Boqueria,9
+restaurant_name,Vanessa's Dumpling House,9
+restaurant_name,Dos Caminos,8
+restaurant_name,Sarabeth's East,7
+restaurant_name,Mamoun's Falafel,7
+restaurant_name,Pepe Rosso To Go,7
+restaurant_name,Donburi-ya,7
+restaurant_name,Waverly Diner,7
+restaurant_name,Sarabeth's Restaurant,7
+restaurant_name,Barbounia,6
+restaurant_name,Lucky's Famous Burgers,6
+restaurant_name,CafÌ© China,6
+restaurant_name,L'Express,6
+restaurant_name,Hatsuhana,6
+restaurant_name,Cho Dang Gol,6
+restaurant_name,Pylos,5
+restaurant_name,Vezzo Thin Crust Pizza,5
+restaurant_name,5 Napkin Burger,5
+restaurant_name,Benihana,5
+restaurant_name,Mission Cantina,5
+restaurant_name,Yama 49,5
+restaurant_name,Delicatessen,5
+restaurant_name,Saravanaa Bhavan,5
+restaurant_name,Serafina Fabulous Pizza,5
+restaurant_name,Junoon,5
+restaurant_name,Tony's Di Napoli,5
+restaurant_name,Dirty Bird to Go,4
+restaurant_name,Tortaria,4
+restaurant_name,Blue Ribbon Brooklyn,4
+restaurant_name,Joe's Shanghai _Àü£¾÷´,4
+restaurant_name,Five Leaves,4
+restaurant_name,Pinto Nouveau Thai Bistro,4
+restaurant_name,indikitch,4
+restaurant_name,Amma,4
+restaurant_name,Lantern Thai Kitchen,4
+restaurant_name,The Loop,4
+restaurant_name,V-Nam Cafe,4
+restaurant_name,12 Chairs,4
+restaurant_name,Grand Sichuan International,4
+restaurant_name,DuMont Burger,3
+restaurant_name,Prosperity Dumpling,3
+restaurant_name,The Odeon,3
+restaurant_name,Amy Ruth's,3
+restaurant_name,Bubby's ,3
+restaurant_name,Dirty Bird To Go (archived),3
+restaurant_name,da Umberto,3
+restaurant_name,Room Service,3
+restaurant_name,Hummus Place,3
+restaurant_name,Friend of a Farmer,3
+restaurant_name,Terakawa Ramen,3
+restaurant_name,Dickson's Farmstand Meats,3
+restaurant_name,Ravagh Persian Grill,3
+restaurant_name,Olea,3
+restaurant_name,Don's Bogam BBQ & Wine Bar,3
+restaurant_name,Kanoyama,3
+restaurant_name,Go! Go! Curry!,3
+restaurant_name,Izakaya Ten,3
+restaurant_name,Carmine's,3
+restaurant_name,Asuka Sushi,3
+restaurant_name,Sarabeth's,3
+restaurant_name,Tres Carnes,3
+restaurant_name,Schnipper's Quality Kitchen,3
+restaurant_name,Hangawi,2
+restaurant_name,Bukhara Grill,2
+restaurant_name,Bistango,2
+restaurant_name,Haandi,2
+restaurant_name,Pongsri Thai,2
+restaurant_name,Song Thai Restaurant & Bar,2
+restaurant_name,Piccolo Angolo,2
+restaurant_name,Bhatti Indian Grill,2
+restaurant_name,Tarallucci e Vino Restaurant,2
+restaurant_name,Haveli Indian Restaurant,2
+restaurant_name,Xe May Sandwich Shop,2
+restaurant_name,Mira Sushi,2
+restaurant_name,UVA Wine Bar & Restaurant,2
+restaurant_name,Hot Kitchen,2
+restaurant_name,El Parador Cafe,2
+restaurant_name,Zero Otto Nove,2
+restaurant_name,brgr,2
+restaurant_name,Aurora,2
+restaurant_name,Big Daddy's,2
+restaurant_name,Olive Garden,2
+restaurant_name,Byblos Restaurant,2
+restaurant_name,Le Grainne Cafe,2
+restaurant_name,DespaÌ±a,2
+restaurant_name,Anjappar Chettinad,1
+restaurant_name,Big Wong Restaurant _¤¾Ñ¼,1
+restaurant_name,Klong,1
+restaurant_name,Haru Gramercy Park,1
+restaurant_name,Chote Nawab,1
+restaurant_name,Pepe Giallo,1
+restaurant_name,Taro Sushi,1
+restaurant_name,Samurai Mama,1
+restaurant_name,Woorijip,1
+restaurant_name,Hibino,1
+restaurant_name,Balade,1
+restaurant_name,Posto,1
+restaurant_name,Kambi Ramen House,1
+restaurant_name,Wo Hop Restaurant,1
+restaurant_name,Spice Thai,1
+restaurant_name,Gaia Italian Cafe,1
+restaurant_name,Chola Eclectic Indian Cuisine,1
+restaurant_name,Rohm Thai,1
+restaurant_name,Dig Inn Seasonal Market,1
+restaurant_name,Socarrat Paella Bar,1
+restaurant_name,Alidoro,1
+restaurant_name,Cipriani Le Specialita,1
+restaurant_name,Sushi Choshi,1
+restaurant_name,Dos Caminos Soho,1
+restaurant_name,La Follia,1
+restaurant_name,Philippe Chow,1
+restaurant_name,The MasalaWala,1
+restaurant_name,Crema Restaurante,1
+restaurant_name,Moonstruck on Second,1
+restaurant_name,Cafe de La Esquina,1
+restaurant_name,67 Burger,1
+restaurant_name,Nha Trang One,1
+restaurant_name,Market Table,1
+restaurant_name,Galli Restaurant,1
+restaurant_name,Hampton Chutney Co.,1
+restaurant_name,Il Bambino,1
+restaurant_name,Kori Restaurant and Bar,1
+restaurant_name,Lamarca Pasta,1
+restaurant_name,Lucky Strike,1
+restaurant_name,Paul & Jimmy's,1
+restaurant_name,Hunan Manor,1
+restaurant_name,Coppola's East,1
+restaurant_name,Emporio,1
+restaurant_name,Wa Jeal,1
+restaurant_name,Le Zie 2000 Trattoria,1
+restaurant_name,Rye House,1
+restaurant_name,Hiroko's Place,1
+restaurant_name,Frank Restaurant,1
+restaurant_name,Sarabeth's West,1
+restaurant_name,'wichcraft,1
+cuisine_type,American,584
+cuisine_type,Japanese,470
+cuisine_type,Italian,298
+cuisine_type,Chinese,215
+cuisine_type,Mexican,77
+cuisine_type,Indian,73
+cuisine_type,Middle Eastern,49
+cuisine_type,Mediterranean,46
+cuisine_type,Thai,19
+cuisine_type,French,18
+cuisine_type,Southern,17
+cuisine_type,Korean,13
+cuisine_type,Spanish,12
+cuisine_type,Vietnamese,7
+cost_of_the_order,12.18,86
+cost_of_the_order,12.13,82
+cost_of_the_order,12.23,47
+cost_of_the_order,24.2,42
+cost_of_the_order,29.1,37
+cost_of_the_order,12.08,36
+cost_of_the_order,24.25,36
+cost_of_the_order,24.3,35
+cost_of_the_order,14.07,32
+cost_of_the_order,29.15,30
+cost_of_the_order,14.12,29
+cost_of_the_order,29.05,29
+cost_of_the_order,19.35,28
+cost_of_the_order,19.4,26
+cost_of_the_order,14.02,23
+cost_of_the_order,25.22,21
+cost_of_the_order,6.69,21
+cost_of_the_order,33.03,20
+cost_of_the_order,32.93,20
+cost_of_the_order,25.27,20
+cost_of_the_order,31.43,20
+cost_of_the_order,19.45,20
+cost_of_the_order,6.74,19
+cost_of_the_order,13.0,17
+cost_of_the_order,13.05,16
+cost_of_the_order,12.95,16
+cost_of_the_order,11.59,15
+cost_of_the_order,12.56,15
+cost_of_the_order,22.36,15
+cost_of_the_order,5.77,15
+cost_of_the_order,12.61,15
+cost_of_the_order,22.26,14
+cost_of_the_order,15.57,14
+cost_of_the_order,9.17,13
+cost_of_the_order,29.25,13
+cost_of_the_order,16.44,12
+cost_of_the_order,16.2,12
+cost_of_the_order,16.98,12
+cost_of_the_order,6.79,12
+cost_of_the_order,16.15,12
+cost_of_the_order,9.22,12
+cost_of_the_order,17.03,12
+cost_of_the_order,8.54,12
+cost_of_the_order,25.17,12
+cost_of_the_order,8.1,11
+cost_of_the_order,5.72,11
+cost_of_the_order,16.1,11
+cost_of_the_order,21.93,11
+cost_of_the_order,15.76,11
+cost_of_the_order,5.82,11
+cost_of_the_order,22.31,11
+cost_of_the_order,29.2,10
+cost_of_the_order,5.92,10
+cost_of_the_order,15.86,10
+cost_of_the_order,31.33,10
+cost_of_the_order,16.01,10
+cost_of_the_order,22.75,10
+cost_of_the_order,22.8,10
+cost_of_the_order,11.64,10
+cost_of_the_order,32.98,10
+cost_of_the_order,16.06,10
+cost_of_the_order,12.66,10
+cost_of_the_order,21.83,9
+cost_of_the_order,16.49,9
+cost_of_the_order,15.96,9
+cost_of_the_order,15.52,9
+cost_of_the_order,9.51,9
+cost_of_the_order,15.91,8
+cost_of_the_order,16.3,8
+cost_of_the_order,6.84,8
+cost_of_the_order,9.12,7
+cost_of_the_order,16.93,7
+cost_of_the_order,14.6,7
+cost_of_the_order,31.38,7
+cost_of_the_order,9.75,7
+cost_of_the_order,11.69,7
+cost_of_the_order,9.65,7
+cost_of_the_order,9.02,7
+cost_of_the_order,9.27,7
+cost_of_the_order,9.41,7
+cost_of_the_order,9.07,7
+cost_of_the_order,13.1,7
+cost_of_the_order,6.07,6
+cost_of_the_order,21.88,6
+cost_of_the_order,14.55,6
+cost_of_the_order,13.97,6
+cost_of_the_order,20.18,6
+cost_of_the_order,22.85,6
+cost_of_the_order,6.02,6
+cost_of_the_order,12.37,6
+cost_of_the_order,14.84,6
+cost_of_the_order,8.63,6
+cost_of_the_order,20.23,5
+cost_of_the_order,15.81,5
+cost_of_the_order,8.83,5
+cost_of_the_order,16.25,5
+cost_of_the_order,12.27,5
+cost_of_the_order,8.97,5
+cost_of_the_order,16.05,5
+cost_of_the_order,14.94,5
+cost_of_the_order,21.34,5
+cost_of_the_order,8.78,5
+cost_of_the_order,29.49,5
+cost_of_the_order,14.5,5
+cost_of_the_order,5.97,4
+cost_of_the_order,8.39,4
+cost_of_the_order,15.47,4
+cost_of_the_order,29.39,4
+cost_of_the_order,8.0,4
+cost_of_the_order,5.67,4
+cost_of_the_order,16.11,4
+cost_of_the_order,15.28,4
+cost_of_the_order,8.05,4
+cost_of_the_order,17.08,4
+cost_of_the_order,9.46,4
+cost_of_the_order,21.39,4
+cost_of_the_order,8.25,4
+cost_of_the_order,14.16,4
+cost_of_the_order,5.87,4
+cost_of_the_order,9.7,4
+cost_of_the_order,24.35,4
+cost_of_the_order,14.65,4
+cost_of_the_order,6.64,4
+cost_of_the_order,8.73,4
+cost_of_the_order,8.2,4
+cost_of_the_order,15.77,4
+cost_of_the_order,29.3,4
+cost_of_the_order,12.47,4
+cost_of_the_order,11.3,3
+cost_of_the_order,13.78,3
+cost_of_the_order,8.34,3
+cost_of_the_order,29.29,3
+cost_of_the_order,14.79,3
+cost_of_the_order,8.68,3
+cost_of_the_order,12.9,3
+cost_of_the_order,12.32,3
+cost_of_the_order,14.99,3
+cost_of_the_order,9.56,3
+cost_of_the_order,15.23,3
+cost_of_the_order,8.49,3
+cost_of_the_order,15.33,3
+cost_of_the_order,29.35,3
+cost_of_the_order,9.6,3
+cost_of_the_order,8.88,3
+cost_of_the_order,13.73,3
+cost_of_the_order,6.11,3
+cost_of_the_order,8.59,3
+cost_of_the_order,6.01,3
+cost_of_the_order,6.06,3
+cost_of_the_order,13.92,3
+cost_of_the_order,15.72,3
+cost_of_the_order,13.68,3
+cost_of_the_order,7.38,3
+cost_of_the_order,12.71,3
+cost_of_the_order,21.29,3
+cost_of_the_order,14.41,3
+cost_of_the_order,16.54,3
+cost_of_the_order,8.3,3
+cost_of_the_order,29.44,3
+cost_of_the_order,20.13,3
+cost_of_the_order,19.89,2
+cost_of_the_order,12.46,2
+cost_of_the_order,4.75,2
+cost_of_the_order,16.39,2
+cost_of_the_order,31.29,2
+cost_of_the_order,20.47,2
+cost_of_the_order,7.86,2
+cost_of_the_order,29.34,2
+cost_of_the_order,11.16,2
+cost_of_the_order,10.24,2
+cost_of_the_order,13.39,2
+cost_of_the_order,7.23,2
+cost_of_the_order,14.46,2
+cost_of_the_order,12.22,2
+cost_of_the_order,14.31,2
+cost_of_the_order,14.7,2
+cost_of_the_order,5.68,2
+cost_of_the_order,15.62,2
+cost_of_the_order,9.85,2
+cost_of_the_order,4.85,2
+cost_of_the_order,14.75,2
+cost_of_the_order,9.55,2
+cost_of_the_order,13.87,2
+cost_of_the_order,7.61,2
+cost_of_the_order,8.35,2
+cost_of_the_order,14.21,2
+cost_of_the_order,18.24,2
+cost_of_the_order,8.98,2
+cost_of_the_order,15.71,2
+cost_of_the_order,8.93,2
+cost_of_the_order,13.19,2
+cost_of_the_order,10.82,2
+cost_of_the_order,7.33,2
+cost_of_the_order,5.63,2
+cost_of_the_order,11.79,2
+cost_of_the_order,11.98,2
+cost_of_the_order,10.14,2
+cost_of_the_order,19.98,2
+cost_of_the_order,6.4,2
+cost_of_the_order,5.73,2
+cost_of_the_order,11.84,2
+cost_of_the_order,15.67,2
+cost_of_the_order,20.52,2
+cost_of_the_order,15.18,2
+cost_of_the_order,11.88,2
+cost_of_the_order,7.81,2
+cost_of_the_order,15.37,2
+cost_of_the_order,13.53,2
+cost_of_the_order,33.37,2
+cost_of_the_order,30.75,1
+cost_of_the_order,7.18,1
+cost_of_the_order,8.92,1
+cost_of_the_order,29.83,1
+cost_of_the_order,33.22,1
+cost_of_the_order,13.34,1
+cost_of_the_order,21.2,1
+cost_of_the_order,19.31,1
+cost_of_the_order,11.83,1
+cost_of_the_order,10.38,1
+cost_of_the_order,16.83,1
+cost_of_the_order,19.59,1
+cost_of_the_order,19.69,1
+cost_of_the_order,13.15,1
+cost_of_the_order,6.7,1
+cost_of_the_order,14.26,1
+cost_of_the_order,14.45,1
+cost_of_the_order,8.15,1
+cost_of_the_order,7.96,1
+cost_of_the_order,7.08,1
+cost_of_the_order,9.26,1
+cost_of_the_order,4.66,1
+cost_of_the_order,4.71,1
+cost_of_the_order,11.93,1
+cost_of_the_order,35.41,1
+cost_of_the_order,10.72,1
+cost_of_the_order,16.78,1
+cost_of_the_order,5.58,1
+cost_of_the_order,13.63,1
+cost_of_the_order,29.54,1
+cost_of_the_order,15.04,1
+cost_of_the_order,4.47,1
+cost_of_the_order,9.61,1
+cost_of_the_order,6.26,1
+cost_of_the_order,17.07,1
+cost_of_the_order,5.48,1
+cost_of_the_order,22.12,1
+cost_of_the_order,6.45,1
+cost_of_the_order,20.32,1
+cost_of_the_order,28.57,1
+cost_of_the_order,22.07,1
+cost_of_the_order,29.88,1
+cost_of_the_order,4.8,1
+cost_of_the_order,8.44,1
+cost_of_the_order,7.71,1
+cost_of_the_order,29.78,1
+cost_of_the_order,31.86,1
+cost_of_the_order,12.42,1
+cost_of_the_order,12.52,1
+cost_of_the_order,15.38,1
+cost_of_the_order,13.24,1
+cost_of_the_order,8.01,1
+cost_of_the_order,29.68,1
+cost_of_the_order,9.32,1
+cost_of_the_order,12.51,1
+cost_of_the_order,5.34,1
+cost_of_the_order,19.3,1
+cost_of_the_order,17.85,1
+cost_of_the_order,16.88,1
+cost_of_the_order,13.77,1
+cost_of_the_order,13.58,1
+cost_of_the_order,33.18,1
+cost_of_the_order,6.55,1
+cost_of_the_order,28.62,1
+cost_of_the_order,12.81,1
+cost_of_the_order,11.11,1
+cost_of_the_order,22.02,1
+cost_of_the_order,33.32,1
+cost_of_the_order,18.43,1
+cost_of_the_order,20.57,1
+cost_of_the_order,15.09,1
+cost_of_the_order,19.74,1
+cost_of_the_order,18.04,1
+cost_of_the_order,31.67,1
+cost_of_the_order,5.05,1
+cost_of_the_order,7.03,1
+cost_of_the_order,14.8,1
+cost_of_the_order,12.17,1
+cost_of_the_order,7.28,1
+cost_of_the_order,15.13,1
+cost_of_the_order,16.74,1
+cost_of_the_order,9.31,1
+cost_of_the_order,21.25,1
+cost_of_the_order,31.87,1
+cost_of_the_order,19.02,1
+cost_of_the_order,34.19,1
+cost_of_the_order,5.53,1
+cost_of_the_order,22.46,1
+cost_of_the_order,29.73,1
+cost_of_the_order,10.43,1
+cost_of_the_order,19.5,1
+cost_of_the_order,4.9,1
+cost_of_the_order,7.67,1
+cost_of_the_order,7.91,1
+cost_of_the_order,19.6,1
+cost_of_the_order,13.48,1
+cost_of_the_order,20.71,1
+cost_of_the_order,20.61,1
+cost_of_the_order,7.66,1
+cost_of_the_order,10.86,1
+cost_of_the_order,7.95,1
+cost_of_the_order,20.86,1
+cost_of_the_order,29.59,1
+day_of_the_week,Weekend,1351
+day_of_the_week,Weekday,547
+rating,Not given,736
+rating,5,588
+rating,4,386
+rating,3,188
+food_preparation_time,21,135
+food_preparation_time,23,123
+food_preparation_time,27,123
+food_preparation_time,22,123
+food_preparation_time,28,121
+food_preparation_time,24,121
+food_preparation_time,20,119
+food_preparation_time,30,119
+food_preparation_time,33,118
+food_preparation_time,35,117
+food_preparation_time,31,116
+food_preparation_time,26,115
+food_preparation_time,25,113
+food_preparation_time,34,113
+food_preparation_time,32,113
+food_preparation_time,29,109
+delivery_time,24,162
+delivery_time,28,148
+delivery_time,29,148
+delivery_time,26,141
+delivery_time,27,138
+delivery_time,30,133
+delivery_time,25,120
+delivery_time,16,90
+delivery_time,19,90
+delivery_time,20,88
+delivery_time,15,87
+delivery_time,22,85
+delivery_time,18,83
+delivery_time,21,81
+delivery_time,17,78
+delivery_time,23,77
+delivery_time,32,59
+delivery_time,33,49
+delivery_time,31,41

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Used Car Price Estimator</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:560px;margin:2rem auto;padding:0 1rem;color:#222}
+  label{display:block;margin:.6rem 0 .2rem;font-weight:600}
+  input,select{width:100%;padding:.5rem;box-sizing:border-box}
+  button{margin-top:1rem;padding:.7rem 1.4rem;font-size:1rem;cursor:pointer}
+  #result{margin-top:1.2rem;font-size:1.3rem;font-weight:700}
+</style>
+</head>
+<body>
+<h1>Used Car Price Estimator</h1>
+<form id="f">
+  <label>Car name (brand + model)</label><input name="name" placeholder="Hyundai Creta 1.6 CRDi" required>
+  <label>Year</label><input name="year" type="number" min="1990" max="2026" required>
+  <label>Kilometers driven</label><input name="kilometers_driven" type="number" min="0" required>
+  <label>Location</label><select name="location">{% for c in choices.Location %}<option>{{c}}</option>{% endfor %}</select>
+  <label>Fuel type</label><select name="fuel_type">{% for c in choices.Fuel_Type %}<option>{{c}}</option>{% endfor %}</select>
+  <label>Transmission</label><select name="transmission">{% for c in choices.Transmission %}<option>{{c}}</option>{% endfor %}</select>
+  <label>Owner type</label><select name="owner_type">{% for c in choices.Owner_Type %}<option>{{c}}</option>{% endfor %}</select>
+  <label>Mileage (kmpl)</label><input name="mileage" type="number" step="0.01">
+  <label>Engine (CC)</label><input name="engine" type="number">
+  <label>Power (bhp)</label><input name="power" type="number" step="0.01">
+  <label>Seats</label><input name="seats" type="number" min="2" max="10" value="5">
+  <button type="submit">Estimate price</button>
+</form>
+<div id="result"></div>
+<script>
+document.getElementById("f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const out = document.getElementById("result");
+  out.textContent = "Calculating…";
+  const body = JSON.stringify(Object.fromEntries(new FormData(e.target)));
+  const r = await fetch("api/predict", {method:"POST", headers:{"Content-Type":"application/json"}, body});
+  const j = await r.json();
+  out.textContent = r.ok ? `Estimated price: ₹${j.price_lakh} lakh` : j.error;
+});
+</script>
+</body>
+</html>
