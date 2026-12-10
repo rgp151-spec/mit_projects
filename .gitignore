@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenv/
+virtualenv/
+.conda/
+conda-env/
+.claude/
+
+*.mp4
+script.docx
+script.pdf

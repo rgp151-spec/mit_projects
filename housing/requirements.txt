@@ -1,0 +1,13 @@
+# Dependencies for Learners_Notebook_Boston_house_price_Full Code.ipynb
+numpy>=1.26
+pandas>=2.1
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+scikit-learn>=1.3
+statsmodels>=0.14
+shap>=0.44
+
+# To run the notebook locally
+jupyter
+ipykernel
